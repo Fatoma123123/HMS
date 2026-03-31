@@ -1,0 +1,20 @@
+<html>
+    <head>
+        
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        
+        <title>Patient - HMS</title>
+    </head>
+    <body>
+        <h3>Welcome Patient</h3>
+        <button onclick="window.location.href='viewHistory.html'">
+            View My Medical History 
+        </button> <br><br>
+        
+        
+        <button onclick="window.location.href='logout.html'">
+            Logout
+        </button> <br><br>
+    </body>
+</html>
